@@ -1,0 +1,1099 @@
+{
+ "fps": 24,
+ "end": 185.67633333333336,
+ "lines": [
+  {
+   "n": 101,
+   "who": "WREN",
+   "text": "My name's Wren. In about three minutes, my best friend is going to rob me. And honestly? I'm going to let him.",
+   "note": "voice over, calm, dry, a little tired",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_101.wav",
+   "dur": 6.271208333333333,
+   "score": 0.9302325581395349,
+   "t0": 0.5,
+   "t1": 6.771208333333333
+  },
+  {
+   "n": 1,
+   "who": "WREN",
+   "text": "Okay. Okay okay okay. If this line is a river... then you're not a map. You're directions.",
+   "note": "muttering to the fragment, excited, quiet",
+   "ex": 0.55,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_01.wav",
+   "dur": 4.986583333333333,
+   "t0": 8.271208333333334,
+   "t1": 13.257791666666666
+  },
+  {
+   "n": 2,
+   "who": "WREN",
+   "text": "Technically. I might be wrong. I'm probably wrong.",
+   "note": "deflating, self-doubt",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_02.wav",
+   "dur": 3.0700833333333333,
+   "t0": 13.607791666666666,
+   "t1": 16.677875
+  },
+  {
+   "n": 3,
+   "who": "CASS",
+   "text": "Wren! Bro. Why is your location a roof in the Drowned Coast at sunset? That's so main character of you.",
+   "note": "loud, arriving, teasing",
+   "ex": 0.75,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_03.wav",
+   "dur": 6.050625,
+   "t0": 17.977875,
+   "t1": 24.0285
+  },
+  {
+   "n": 4,
+   "who": "WREN",
+   "text": "I found something.",
+   "note": "quiet, serious",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_04.wav",
+   "dur": 0.7984166666666667,
+   "t0": 24.378500000000003,
+   "t1": 25.17691666666667
+  },
+  {
+   "n": 5,
+   "who": "CASS",
+   "text": "You always find something. Last week you found a spoon and called it pre-Breaking cutlery.",
+   "note": "roasting, grinning",
+   "ex": 0.65,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_05.wav",
+   "dur": 4.86925,
+   "t0": 25.526916666666672,
+   "t1": 30.396166666666673
+  },
+  {
+   "n": 6,
+   "who": "WREN",
+   "text": "It was pre-Breaking cutlery.",
+   "note": "offended",
+   "ex": 0.6,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_06.wav",
+   "dur": 1.761875,
+   "t0": 30.746166666666674,
+   "t1": 32.50804166666668
+  },
+  {
+   "n": 7,
+   "who": "CASS",
+   "text": "It was mid, is what it was.",
+   "note": "deadpan",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_07.wav",
+   "dur": 1.627625,
+   "t0": 32.85804166666668,
+   "t1": 34.48566666666668
+  },
+  {
+   "n": 8,
+   "who": "WREN",
+   "text": "Cass. Look at it. Real old-world script. Not a copy. And this mark? It's pointing at the center.",
+   "note": "building intensity",
+   "ex": 0.6,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_08.wav",
+   "dur": 6.547833333333333,
+   "t0": 34.98566666666668,
+   "t1": 41.53350000000002
+  },
+  {
+   "n": 9,
+   "who": "CASS",
+   "text": "Hold on. The center center? Like... the forbidden one?",
+   "note": "joke drops, serious",
+   "ex": 0.55,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_09.wav",
+   "dur": 2.9607083333333333,
+   "t0": 41.88350000000002,
+   "t1": 44.844208333333356
+  },
+  {
+   "n": 10,
+   "who": "WREN",
+   "text": "Where the Breaking started. The Origin.",
+   "note": "hushed",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_10.wav",
+   "dur": 2.3280416666666666,
+   "t0": 45.19420833333336,
+   "t1": 47.52225000000002
+  },
+  {
+   "n": 11,
+   "who": "CASS",
+   "text": "No cap?",
+   "note": "whisper, hyped",
+   "ex": 0.6,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_11.wav",
+   "dur": 0.6584583333333334,
+   "t0": 48.12225000000002,
+   "t1": 48.78070833333336
+  },
+  {
+   "n": 12,
+   "who": "WREN",
+   "text": "No cap. I think. I need like two more days to check it.",
+   "note": "confident then hedging",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_12.wav",
+   "dur": 3.67625,
+   "t0": 49.13070833333336,
+   "t1": 52.80695833333336
+  },
+  {
+   "n": 13,
+   "who": "CASS",
+   "text": "Two days?! Bro, House Ardent is buying tonight. Tonight. We'd be on the Ledger by breakfast. Your mom's debt? Gone. Deadass.",
+   "note": "fast, selling it",
+   "ex": 0.8,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_13.wav",
+   "dur": 8.035333333333334,
+   "t0": 53.156958333333364,
+   "t1": 61.1922916666667
+  },
+  {
+   "n": 14,
+   "who": "WREN",
+   "text": "And if I'm wrong, we sell a House a fake, and they feed us to the Wardens.",
+   "note": "dry, anxious",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_14.wav",
+   "dur": 3.6774583333333335,
+   "t0": 61.5422916666667,
+   "t1": 65.21975000000003
+  },
+  {
+   "n": 15,
+   "who": "MARA",
+   "text": "He's not wrong.",
+   "note": "off screen, calm, dry",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_15.wav",
+   "dur": 1.2749166666666667,
+   "t0": 66.01975000000003,
+   "t1": 67.2946666666667
+  },
+  {
+   "n": 16,
+   "who": "CASS",
+   "text": "Who invited the cryptid?",
+   "note": "startled, sarcastic",
+   "ex": 0.7,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_16.wav",
+   "dur": 1.306875,
+   "t0": 67.6446666666667,
+   "t1": 68.9515416666667
+  },
+  {
+   "n": 17,
+   "who": "MARA",
+   "text": "Nobody. That's kind of my thing.",
+   "note": "flat, dry",
+   "ex": 0.35,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_17.wav",
+   "dur": 2.6102083333333335,
+   "t0": 69.3015416666667,
+   "t1": 71.91175000000003
+  },
+  {
+   "n": 18,
+   "who": "MARA",
+   "text": "The script on that piece is real. I've seen the same marks out on the White Mile. Nobody else out here could've read it. You did.",
+   "note": "sincere, steady",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_18.wav",
+   "dur": 9.783625,
+   "t0": 72.26175000000002,
+   "t1": 82.04537500000002
+  },
+  {
+   "n": 19,
+   "who": "WREN",
+   "text": "Oh. I... thanks. That's... yeah. Cool. Cool cool.",
+   "note": "flustered",
+   "ex": 0.6,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_19.wav",
+   "dur": 3.4589166666666666,
+   "t0": 82.54537500000002,
+   "t1": 86.00429166666669
+  },
+  {
+   "n": 20,
+   "who": "CASS",
+   "text": "Oh, he's cooked.",
+   "note": "amused",
+   "ex": 0.6,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_20.wav",
+   "dur": 0.961875,
+   "t0": 86.35429166666668,
+   "t1": 87.31616666666669
+  },
+  {
+   "n": 21,
+   "who": "MARA",
+   "text": "Don't make it weird.",
+   "note": "quick",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_21.wav",
+   "dur": 1.349625,
+   "t0": 87.66616666666668,
+   "t1": 89.01579166666669
+  },
+  {
+   "n": 22,
+   "who": "WREN",
+   "text": "I wasn't making it weird. You're making it weird.",
+   "note": "defensive",
+   "ex": 0.55,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_22.wav",
+   "dur": 2.428916666666667,
+   "t0": 89.36579166666668,
+   "t1": 91.79470833333335
+  },
+  {
+   "n": 23,
+   "who": "MARA",
+   "text": "Wren. Whatever's at the center... people have died looking for it. Your dad...",
+   "note": "soft, careful",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_23.wav",
+   "dur": 6.598416666666667,
+   "t0": 92.14470833333334,
+   "t1": 98.743125
+  },
+  {
+   "n": 24,
+   "who": "WREN",
+   "text": "I know what happened to my dad.",
+   "note": "quiet, closed off",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_24.wav",
+   "dur": 1.58625,
+   "t0": 98.793125,
+   "t1": 100.37937500000001
+  },
+  {
+   "n": 25,
+   "who": "CASS",
+   "text": "Which is why we do it right. My writ, my name on the sale, nobody touches you. I got you. You know I got you.",
+   "note": "warm, persuasive",
+   "ex": 0.55,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_25.wav",
+   "dur": 6.118333333333333,
+   "t0": 102.57937500000001,
+   "t1": 108.69770833333335
+  },
+  {
+   "n": 106,
+   "who": "WREN",
+   "text": "Like the peaches?",
+   "note": "flat, pointed",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_106.wav",
+   "dur": 0.9063333333333333,
+   "score": 1.0,
+   "t0": 109.19770833333335,
+   "t1": 110.10404166666669
+  },
+  {
+   "n": 107,
+   "who": "CASS",
+   "text": "Oh my god. We were nine!",
+   "note": "laughing, caught",
+   "ex": 0.7,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_107.wav",
+   "dur": 1.883125,
+   "score": 1.0,
+   "t0": 110.45404166666668,
+   "t1": 112.33716666666669
+  },
+  {
+   "n": 108,
+   "who": "WREN",
+   "text": "I read the vending machine. Forty cans came out. You got forty cans. I got the receipt.",
+   "note": "dry, counting it off",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_108.wav",
+   "dur": 5.098708333333334,
+   "score": 0.9375,
+   "t0": 112.58716666666669,
+   "t1": 117.68587500000002
+  },
+  {
+   "n": 109,
+   "who": "CASS",
+   "text": "And I shared!",
+   "note": "defensive, loud",
+   "ex": 0.75,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_109.wav",
+   "dur": 1.1234166666666667,
+   "score": 1.0,
+   "t0": 118.03587500000002,
+   "t1": 119.15929166666669
+  },
+  {
+   "n": 120,
+   "who": "WREN",
+   "text": "Four. You shared four.",
+   "note": "deadpan",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_120.wav",
+   "dur": 1.8261666666666667,
+   "score": 0.6666666666666666,
+   "t0": 119.40929166666669,
+   "t1": 121.23545833333336
+  },
+  {
+   "n": 121,
+   "who": "MARA",
+   "text": "I have so many questions.",
+   "note": "dry",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_121.wav",
+   "dur": 2.5025,
+   "score": 1.0,
+   "t0": 121.83545833333335,
+   "t1": 124.33795833333335
+  },
+  {
+   "n": 26,
+   "who": "WREN",
+   "text": "Let me just... double-check the last line.",
+   "note": "hesitant",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_26.wav",
+   "dur": 1.7202083333333333,
+   "t0": 125.13795833333334,
+   "t1": 126.85816666666668
+  },
+  {
+   "n": 27,
+   "who": "CASS",
+   "text": "Take your time, genius.",
+   "note": "light, already moving",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_27.wav",
+   "dur": 1.3290833333333334,
+   "t0": 127.45816666666667,
+   "t1": 128.78725
+  },
+  {
+   "n": 28,
+   "who": "MARA",
+   "text": "Uh. Wren.",
+   "note": "uneasy",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_28.wav",
+   "dur": 1.5195416666666666,
+   "t0": 131.38725,
+   "t1": 132.90679166666666
+  },
+  {
+   "n": 29,
+   "who": "WREN",
+   "text": "One sec. One sec, I'm almost...",
+   "note": "distracted",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_29.wav",
+   "dur": 2.6438333333333333,
+   "t0": 133.25679166666666,
+   "t1": 135.900625
+  },
+  {
+   "n": 30,
+   "who": "MARA",
+   "text": "He's gone.",
+   "note": "flat",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_30.wav",
+   "dur": 0.8807916666666666,
+   "t0": 136.300625,
+   "t1": 137.18141666666665
+  },
+  {
+   "n": 31,
+   "who": "CASS",
+   "text": "If you don't take it, someone else will! Love you, bro!",
+   "note": "far off screen, shouting",
+   "ex": 0.85,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_31.wav",
+   "dur": 3.3172916666666667,
+   "t0": 138.58141666666666,
+   "t1": 141.89870833333333
+  },
+  {
+   "n": 32,
+   "who": "WREN",
+   "text": "Okay. ...Next one.",
+   "note": "long beat, swallowing it",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_32.wav",
+   "dur": 0.86,
+   "t0": 144.09870833333332,
+   "t1": 144.95870833333333
+  },
+  {
+   "n": 33,
+   "who": "MARA",
+   "text": "You're seriously not mad?",
+   "note": "disbelief",
+   "ex": 0.55,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_33.wav",
+   "dur": 1.9009583333333333,
+   "t0": 145.85870833333334,
+   "t1": 147.75966666666667
+  },
+  {
+   "n": 110,
+   "who": "WREN",
+   "text": "He's got the writ. I've got a notebook. That's just how it works.",
+   "note": "resigned, quiet",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_110.wav",
+   "dur": 3.4089583333333335,
+   "score": 0.9230769230769231,
+   "t0": 148.25966666666667,
+   "t1": 151.66862500000002
+  },
+  {
+   "n": 111,
+   "who": "MARA",
+   "text": "That's not how it should work.",
+   "note": "firm, low",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_111.wav",
+   "dur": 1.3540416666666666,
+   "score": 1.0,
+   "t0": 152.16862500000002,
+   "t1": 153.52266666666668
+  },
+  {
+   "n": 112,
+   "who": "WREN",
+   "text": "He took the fragment. He didn't take what it says.",
+   "note": "a small spark",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_112.wav",
+   "dur": 2.4080833333333334,
+   "score": 1.0,
+   "t0": 154.3226666666667,
+   "t1": 156.73075000000003
+  },
+  {
+   "n": 113,
+   "who": "MARA",
+   "text": "You copied it.",
+   "note": "impressed, half a smile",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_113.wav",
+   "dur": 1.2774166666666666,
+   "score": 1.0,
+   "t0": 157.23075000000003,
+   "t1": 158.50816666666668
+  },
+  {
+   "n": 114,
+   "who": "WREN",
+   "text": "Every line. And I was right. It's not directions to the Origin.",
+   "note": "quiet steel",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_114.wav",
+   "dur": 4.082,
+   "score": 1.0,
+   "t0": 159.00816666666668,
+   "t1": 163.09016666666668
+  },
+  {
+   "n": 35,
+   "who": "MARA",
+   "text": "Then what is it?",
+   "note": "",
+   "ex": 0.45,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_35.wav",
+   "dur": 2.5345,
+   "t0": 163.59016666666668,
+   "t1": 166.12466666666668
+  },
+  {
+   "n": 36,
+   "who": "WREN",
+   "text": "It's signed. Whoever drew this map... it's my dad's name.",
+   "note": "voice cracks, slow",
+   "ex": 0.65,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_36.wav",
+   "dur": 2.8945833333333333,
+   "t0": 166.82466666666667,
+   "t1": 169.71925000000002
+  },
+  {
+   "n": 115,
+   "who": "MARA",
+   "text": "Wren. Your dad's been dead for ten years.",
+   "note": "careful, cold dread",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_115.wav",
+   "dur": 3.9870833333333335,
+   "score": 0.8,
+   "t0": 171.41925,
+   "t1": 175.40633333333335
+  },
+  {
+   "n": 116,
+   "who": "WREN",
+   "text": "I know.",
+   "note": "barely a whisper",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_116.wav",
+   "dur": 0.453,
+   "score": 1.0,
+   "t0": 176.40633333333335,
+   "t1": 176.85933333333335
+  },
+  {
+   "n": 117,
+   "who": "MARA",
+   "text": "Wren. What is that?",
+   "note": "scared, staring past him",
+   "ex": 0.65,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_117.wav",
+   "dur": 2.469333333333333,
+   "score": 0.75,
+   "t0": 179.85933333333335,
+   "t1": 182.3286666666667
+  },
+  {
+   "n": 118,
+   "who": "WREN",
+   "text": "That's the center.",
+   "note": "hollow, awed",
+   "ex": 0.5,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_118.wav",
+   "dur": 1.1476666666666666,
+   "score": 1.0,
+   "t0": 183.52866666666668,
+   "t1": 184.67633333333336
+  },
+  {
+   "n": 119,
+   "who": "SERA",
+   "text": "Mister Dorne. Sit. Now, tell me about the boy who read this for you.",
+   "note": "calm, generous, terrifying, over the title",
+   "ex": 0.4,
+   "file": "D:/All Projects/Ruin-Runners/voices/ep01/line_119.wav",
+   "dur": 4.896458333333333,
+   "score": 0.8571428571428571,
+   "t0": 187.27633333333335,
+   "t1": 192.17279166666668
+  }
+ ],
+ "shots": [
+  [
+   1,
+   85,
+   "CITY",
+   []
+  ],
+  [
+   85,
+   200,
+   "EST",
+   []
+  ],
+  [
+   200,
+   328,
+   "READ",
+   [
+    "W"
+   ]
+  ],
+  [
+   328,
+   432,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   432,
+   478,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   478,
+   586,
+   "MED",
+   [
+    "C"
+   ]
+  ],
+  [
+   586,
+   614,
+   "OTS",
+   [
+    "W",
+    "C"
+   ]
+  ],
+  [
+   614,
+   739,
+   "OTS",
+   [
+    "C",
+    "W"
+   ]
+  ],
+  [
+   739,
+   790,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   790,
+   841,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   841,
+   915,
+   "OTS",
+   [
+    "W",
+    "C"
+   ]
+  ],
+  [
+   915,
+   1006,
+   "MED",
+   [
+    "W"
+   ]
+  ],
+  [
+   1006,
+   1086,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   1086,
+   1156,
+   "CUP",
+   [
+    "W"
+   ]
+  ],
+  [
+   1156,
+   1180,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   1180,
+   1277,
+   "TWO",
+   []
+  ],
+  [
+   1277,
+   1398,
+   "MED",
+   [
+    "C"
+   ]
+  ],
+  [
+   1398,
+   1478,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   1478,
+   1585,
+   "OTS",
+   [
+    "W",
+    "C"
+   ]
+  ],
+  [
+   1585,
+   1601,
+   "TWO",
+   []
+  ],
+  [
+   1601,
+   1624,
+   "MED",
+   [
+    "M"
+   ]
+  ],
+  [
+   1624,
+   1664,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   1664,
+   1735,
+   "MED",
+   [
+    "M"
+   ]
+  ],
+  [
+   1735,
+   1883,
+   "OTS",
+   [
+    "M",
+    "W"
+   ]
+  ],
+  [
+   1883,
+   1982,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   1982,
+   2074,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   2074,
+   2105,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   2105,
+   2146,
+   "CU",
+   [
+    "M"
+   ]
+  ],
+  [
+   2146,
+   2212,
+   "OTS",
+   [
+    "W",
+    "M"
+   ]
+  ],
+  [
+   2212,
+   2372,
+   "CUP",
+   [
+    "M"
+   ]
+  ],
+  [
+   2372,
+   2418,
+   "CUP",
+   [
+    "W"
+   ]
+  ],
+  [
+   2418,
+   2463,
+   "WIDE3",
+   []
+  ],
+  [
+   2463,
+   2543,
+   "OTS",
+   [
+    "C",
+    "W"
+   ]
+  ],
+  [
+   2543,
+   2622,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   2622,
+   2652,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   2652,
+   2703,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   2703,
+   2775,
+   "OTS",
+   [
+    "W",
+    "C"
+   ]
+  ],
+  [
+   2775,
+   2834,
+   "CU",
+   [
+    "C"
+   ]
+  ],
+  [
+   2834,
+   2867,
+   "MED",
+   [
+    "C"
+   ]
+  ],
+  [
+   2867,
+   2925,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   2925,
+   3004,
+   "CU",
+   [
+    "M"
+   ]
+  ],
+  [
+   3004,
+   3060,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   3060,
+   3154,
+   "TWO",
+   []
+  ],
+  [
+   3154,
+   3199,
+   "CU",
+   [
+    "M"
+   ]
+  ],
+  [
+   3199,
+   3272,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   3272,
+   3327,
+   "MED",
+   [
+    "M"
+   ]
+  ],
+  [
+   3327,
+   3386,
+   "CRATE",
+   []
+  ],
+  [
+   3386,
+   3459,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   3459,
+   3502,
+   "CUP",
+   [
+    "W"
+   ]
+  ],
+  [
+   3502,
+   3559,
+   "MED",
+   [
+    "M"
+   ]
+  ],
+  [
+   3559,
+   3653,
+   "CUP",
+   [
+    "W"
+   ]
+  ],
+  [
+   3653,
+   3705,
+   "CU",
+   [
+    "M"
+   ]
+  ],
+  [
+   3705,
+   3775,
+   "OTS",
+   [
+    "W",
+    "M"
+   ]
+  ],
+  [
+   3775,
+   3817,
+   "CU",
+   [
+    "M"
+   ]
+  ],
+  [
+   3817,
+   3872,
+   "OTS",
+   [
+    "W",
+    "M"
+   ]
+  ],
+  [
+   3872,
+   3927,
+   "CUP",
+   [
+    "W"
+   ]
+  ],
+  [
+   3927,
+   4005,
+   "CU",
+   [
+    "M"
+   ]
+  ],
+  [
+   4005,
+   4115,
+   "CUP",
+   [
+    "W"
+   ]
+  ],
+  [
+   4115,
+   4235,
+   "CUP",
+   [
+    "M"
+   ]
+  ],
+  [
+   4235,
+   4260,
+   "CU",
+   [
+    "W"
+   ]
+  ],
+  [
+   4260,
+   4318,
+   "BEAMWIDE",
+   []
+  ],
+  [
+   4318,
+   4406,
+   "CUP",
+   [
+    "M"
+   ]
+  ],
+  [
+   4406,
+   4435,
+   "BEAMREV",
+   []
+  ],
+  [
+   4435,
+   4458,
+   "BEAMWIDE",
+   []
+  ]
+ ]
+}
