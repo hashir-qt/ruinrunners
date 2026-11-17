@@ -1,0 +1,159 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial Black,70,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,1,0,1,5,2,2,80,80,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:01.44,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}MY NAME'S WREN.
+Dialogue: 0,0:00:01.40,0:00:02.77,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IN ABOUT THREE MINUTES,
+Dialogue: 0,0:00:02.73,0:00:03.78,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}MY BEST FRIEND IS
+Dialogue: 0,0:00:03.74,0:00:04.74,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}GOING TO ROB ME.
+Dialogue: 0,0:00:04.70,0:00:05.54,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}AND HONESTLY?
+Dialogue: 0,0:00:05.50,0:00:06.49,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I'M GOING TO LET
+Dialogue: 0,0:00:06.45,0:00:06.81,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}HIM.
+Dialogue: 0,0:00:08.27,0:00:09.53,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}OKAY. OKAY OKAY OKAY.
+Dialogue: 0,0:00:09.49,0:00:10.43,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IF THIS LINE IS
+Dialogue: 0,0:00:10.39,0:00:10.96,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}A RIVER...
+Dialogue: 0,0:00:10.92,0:00:11.97,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}THEN YOU'RE NOT A
+Dialogue: 0,0:00:11.93,0:00:13.30,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}MAP. YOU'RE DIRECTIONS.
+Dialogue: 0,0:00:13.61,0:00:15.10,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}TECHNICALLY. I MIGHT BE
+Dialogue: 0,0:00:15.06,0:00:16.72,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WRONG. I'M PROBABLY WRONG.
+Dialogue: 0,0:00:17.98,0:00:18.68,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}WREN! BRO.
+Dialogue: 0,0:00:18.64,0:00:19.89,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}WHY IS YOUR LOCATION
+Dialogue: 0,0:00:19.85,0:00:20.71,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}A ROOF IN THE
+Dialogue: 0,0:00:20.67,0:00:22.14,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}DROWNED COAST AT SUNSET?
+Dialogue: 0,0:00:22.10,0:00:23.57,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}THAT'S SO MAIN CHARACTER
+Dialogue: 0,0:00:23.53,0:00:24.07,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}OF YOU.
+Dialogue: 0,0:00:24.38,0:00:25.22,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I FOUND SOMETHING.
+Dialogue: 0,0:00:25.53,0:00:27.00,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}YOU ALWAYS FIND SOMETHING.
+Dialogue: 0,0:00:26.96,0:00:28.08,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}LAST WEEK YOU FOUND
+Dialogue: 0,0:00:28.04,0:00:29.10,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}A SPOON AND CALLED
+Dialogue: 0,0:00:29.06,0:00:30.44,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}IT PRE-BREAKING CUTLERY.
+Dialogue: 0,0:00:30.75,0:00:32.55,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT WAS PRE-BREAKING CUTLERY.
+Dialogue: 0,0:00:32.86,0:00:33.60,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}IT WAS MID,
+Dialogue: 0,0:00:33.56,0:00:34.53,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}IS WHAT IT WAS.
+Dialogue: 0,0:00:34.99,0:00:36.23,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}CASS. LOOK AT IT.
+Dialogue: 0,0:00:36.19,0:00:37.76,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}REAL OLD-WORLD SCRIPT.
+Dialogue: 0,0:00:37.72,0:00:38.59,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}NOT A COPY.
+Dialogue: 0,0:00:38.55,0:00:39.60,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}AND THIS MARK?
+Dialogue: 0,0:00:39.56,0:00:41.00,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT'S POINTING AT THE
+Dialogue: 0,0:00:40.96,0:00:41.57,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}CENTER.
+Dialogue: 0,0:00:41.88,0:00:42.45,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}HOLD ON.
+Dialogue: 0,0:00:42.41,0:00:43.51,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}THE CENTER CENTER?
+Dialogue: 0,0:00:43.47,0:00:44.88,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}LIKE... THE FORBIDDEN ONE?
+Dialogue: 0,0:00:45.19,0:00:46.84,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WHERE THE BREAKING STARTED.
+Dialogue: 0,0:00:46.80,0:00:47.56,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}THE ORIGIN.
+Dialogue: 0,0:00:48.12,0:00:48.82,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}NO CAP?
+Dialogue: 0,0:00:49.13,0:00:49.71,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}NO CAP.
+Dialogue: 0,0:00:49.67,0:00:50.32,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I THINK.
+Dialogue: 0,0:00:50.28,0:00:51.34,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I NEED LIKE TWO
+Dialogue: 0,0:00:51.30,0:00:52.55,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}MORE DAYS TO CHECK
+Dialogue: 0,0:00:52.51,0:00:52.85,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT.
+Dialogue: 0,0:00:53.16,0:00:53.93,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}TWO DAYS?!
+Dialogue: 0,0:00:53.89,0:00:55.27,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}BRO, HOUSE ARDENT IS
+Dialogue: 0,0:00:55.23,0:00:56.30,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}BUYING TONIGHT.
+Dialogue: 0,0:00:56.26,0:00:57.58,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}TONIGHT. WE'D BE ON
+Dialogue: 0,0:00:57.54,0:00:59.16,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}THE LEDGER BY BREAKFAST.
+Dialogue: 0,0:00:59.12,0:01:00.26,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}YOUR MOM'S DEBT?
+Dialogue: 0,0:01:00.22,0:01:01.23,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}GONE. DEADASS.
+Dialogue: 0,0:01:01.54,0:01:02.46,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}AND IF I'M WRONG,
+Dialogue: 0,0:01:02.42,0:01:03.24,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WE SELL A HOUSE
+Dialogue: 0,0:01:03.20,0:01:03.65,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}A FAKE,
+Dialogue: 0,0:01:03.61,0:01:04.48,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}AND THEY FEED US
+Dialogue: 0,0:01:04.44,0:01:05.26,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}TO THE WARDENS.
+Dialogue: 0,0:01:06.02,0:01:07.33,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}HE'S NOT WRONG.
+Dialogue: 0,0:01:07.64,0:01:08.99,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}WHO INVITED THE CRYPTID?
+Dialogue: 0,0:01:09.30,0:01:11.13,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}NOBODY. THAT'S KIND OF
+Dialogue: 0,0:01:11.09,0:01:11.95,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}MY THING.
+Dialogue: 0,0:01:12.26,0:01:13.72,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}THE SCRIPT ON THAT
+Dialogue: 0,0:01:13.68,0:01:14.85,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}PIECE IS REAL.
+Dialogue: 0,0:01:14.81,0:01:16.27,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}I'VE SEEN THE SAME
+Dialogue: 0,0:01:16.23,0:01:17.55,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}MARKS OUT ON THE
+Dialogue: 0,0:01:17.51,0:01:18.47,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}WHITE MILE.
+Dialogue: 0,0:01:18.43,0:01:20.03,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}NOBODY ELSE OUT HERE
+Dialogue: 0,0:01:19.99,0:01:21.38,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}COULD'VE READ IT.
+Dialogue: 0,0:01:21.34,0:01:22.09,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}YOU DID.
+Dialogue: 0,0:01:22.55,0:01:23.14,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}OH. I...
+Dialogue: 0,0:01:23.10,0:01:24.31,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}THANKS. THAT'S...
+Dialogue: 0,0:01:24.27,0:01:25.21,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}YEAH. COOL.
+Dialogue: 0,0:01:25.17,0:01:26.04,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}COOL COOL.
+Dialogue: 0,0:01:26.35,0:01:27.36,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}OH, HE'S COOKED.
+Dialogue: 0,0:01:27.67,0:01:29.06,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}DON'T MAKE IT WEIRD.
+Dialogue: 0,0:01:29.37,0:01:30.32,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I WASN'T MAKING IT
+Dialogue: 0,0:01:30.28,0:01:31.47,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WEIRD. YOU'RE MAKING IT
+Dialogue: 0,0:01:31.43,0:01:31.83,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WEIRD.
+Dialogue: 0,0:01:32.14,0:01:34.27,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}WREN. WHATEVER'S AT THE
+Dialogue: 0,0:01:34.23,0:01:36.44,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}CENTER... PEOPLE HAVE DIED
+Dialogue: 0,0:01:36.40,0:01:37.86,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}LOOKING FOR IT.
+Dialogue: 0,0:01:37.82,0:01:38.78,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}YOUR DAD...
+Dialogue: 0,0:01:38.79,0:01:39.86,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I KNOW WHAT HAPPENED
+Dialogue: 0,0:01:39.82,0:01:40.42,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}TO MY DAD.
+Dialogue: 0,0:01:42.58,0:01:43.50,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}WHICH IS WHY WE
+Dialogue: 0,0:01:43.46,0:01:44.23,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}DO IT RIGHT.
+Dialogue: 0,0:01:44.19,0:01:44.75,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}MY WRIT,
+Dialogue: 0,0:01:44.71,0:01:45.57,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}MY NAME ON THE
+Dialogue: 0,0:01:45.53,0:01:46.97,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}SALE, NOBODY TOUCHES YOU.
+Dialogue: 0,0:01:46.93,0:01:47.60,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}I GOT YOU.
+Dialogue: 0,0:01:47.56,0:01:48.43,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}YOU KNOW I GOT
+Dialogue: 0,0:01:48.39,0:01:48.74,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}YOU.
+Dialogue: 0,0:01:49.20,0:01:50.14,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}LIKE THE PEACHES?
+Dialogue: 0,0:01:50.45,0:01:51.33,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}OH MY GOD.
+Dialogue: 0,0:01:51.29,0:01:52.38,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}WE WERE NINE!
+Dialogue: 0,0:01:52.59,0:01:53.72,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I READ THE VENDING
+Dialogue: 0,0:01:53.68,0:01:55.15,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}MACHINE. FORTY CANS CAME
+Dialogue: 0,0:01:55.11,0:01:56.25,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}OUT. YOU GOT FORTY
+Dialogue: 0,0:01:56.21,0:01:57.18,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}CANS. I GOT THE
+Dialogue: 0,0:01:57.14,0:01:57.73,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}RECEIPT.
+Dialogue: 0,0:01:58.04,0:01:59.20,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}AND I SHARED!
+Dialogue: 0,0:01:59.41,0:02:01.28,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}FOUR. YOU SHARED FOUR.
+Dialogue: 0,0:02:01.84,0:02:03.31,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}I HAVE SO MANY
+Dialogue: 0,0:02:03.27,0:02:04.38,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}QUESTIONS.
+Dialogue: 0,0:02:05.14,0:02:05.74,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}LET ME JUST...
+Dialogue: 0,0:02:05.70,0:02:06.90,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}DOUBLE-CHECK THE LAST LINE.
+Dialogue: 0,0:02:07.46,0:02:08.37,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}TAKE YOUR TIME,
+Dialogue: 0,0:02:08.33,0:02:08.83,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}GENIUS.
+Dialogue: 0,0:02:11.39,0:02:12.95,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}UH. WREN.
+Dialogue: 0,0:02:13.26,0:02:14.10,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}ONE SEC.
+Dialogue: 0,0:02:14.06,0:02:14.90,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}ONE SEC,
+Dialogue: 0,0:02:14.86,0:02:15.94,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I'M ALMOST...
+Dialogue: 0,0:02:16.30,0:02:17.22,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}HE'S GONE.
+Dialogue: 0,0:02:18.58,0:02:19.67,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}IF YOU DON'T TAKE
+Dialogue: 0,0:02:19.63,0:02:21.00,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}IT, SOMEONE ELSE WILL!
+Dialogue: 0,0:02:20.96,0:02:21.61,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}LOVE YOU,
+Dialogue: 0,0:02:21.57,0:02:21.94,Cap,,0,0,0,,{\c&H0078D2FF&\fad(40,0)}BRO!
+Dialogue: 0,0:02:24.10,0:02:25.00,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}OKAY. ...NEXT ONE.
+Dialogue: 0,0:02:25.86,0:02:27.80,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}YOU'RE SERIOUSLY NOT MAD?
+Dialogue: 0,0:02:28.26,0:02:29.27,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}HE'S GOT THE WRIT.
+Dialogue: 0,0:02:29.23,0:02:30.35,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I'VE GOT A NOTEBOOK.
+Dialogue: 0,0:02:30.31,0:02:31.32,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}THAT'S JUST HOW IT
+Dialogue: 0,0:02:31.28,0:02:31.71,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WORKS.
+Dialogue: 0,0:02:32.17,0:02:32.99,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}THAT'S NOT HOW IT
+Dialogue: 0,0:02:32.95,0:02:33.56,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}SHOULD WORK.
+Dialogue: 0,0:02:34.32,0:02:35.39,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}HE TOOK THE FRAGMENT.
+Dialogue: 0,0:02:35.35,0:02:36.32,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}HE DIDN'T TAKE WHAT
+Dialogue: 0,0:02:36.28,0:02:36.77,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT SAYS.
+Dialogue: 0,0:02:37.23,0:02:38.55,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}YOU COPIED IT.
+Dialogue: 0,0:02:39.01,0:02:39.83,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}EVERY LINE.
+Dialogue: 0,0:02:39.79,0:02:40.91,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}AND I WAS RIGHT.
+Dialogue: 0,0:02:40.87,0:02:42.35,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT'S NOT DIRECTIONS TO
+Dialogue: 0,0:02:42.31,0:02:43.13,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}THE ORIGIN.
+Dialogue: 0,0:02:43.59,0:02:46.16,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}THEN WHAT IS IT?
+Dialogue: 0,0:02:46.82,0:02:47.55,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT'S SIGNED.
+Dialogue: 0,0:02:47.51,0:02:48.73,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}WHOEVER DREW THIS MAP...
+Dialogue: 0,0:02:48.69,0:02:49.76,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}IT'S MY DAD'S NAME.
+Dialogue: 0,0:02:51.42,0:02:53.54,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}WREN. YOUR DAD'S BEEN
+Dialogue: 0,0:02:53.50,0:02:55.45,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}DEAD FOR TEN YEARS.
+Dialogue: 0,0:02:56.41,0:02:56.90,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}I KNOW.
+Dialogue: 0,0:02:59.86,0:03:02.37,Cap,,0,0,0,,{\c&H00E6C8FF&\fad(40,0)}WREN. WHAT IS THAT?
+Dialogue: 0,0:03:03.53,0:03:04.72,Cap,,0,0,0,,{\c&H00FFFFFF&\fad(40,0)}THAT'S THE CENTER.
+Dialogue: 0,0:03:07.28,0:03:08.31,Cap,,0,0,0,,{\c&H00D0D0FF&\fad(40,0)}MISTER DORNE.
+Dialogue: 0,0:03:08.27,0:03:09.04,Cap,,0,0,0,,{\c&H00D0D0FF&\fad(40,0)}SIT. NOW,
+Dialogue: 0,0:03:09.00,0:03:10.29,Cap,,0,0,0,,{\c&H00D0D0FF&\fad(40,0)}TELL ME ABOUT THE
+Dialogue: 0,0:03:10.25,0:03:11.55,Cap,,0,0,0,,{\c&H00D0D0FF&\fad(40,0)}BOY WHO READ THIS
+Dialogue: 0,0:03:11.51,0:03:12.21,Cap,,0,0,0,,{\c&H00D0D0FF&\fad(40,0)}FOR YOU.
